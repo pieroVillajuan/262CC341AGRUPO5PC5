@@ -1,0 +1,22 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### credenciales: NUNCA subir al repositorio
+.env
+
+### NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+### IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+.DS_Store
