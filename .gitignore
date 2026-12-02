@@ -6,7 +6,7 @@ target/
 
 ### credenciales: NUNCA subir al repositorio
 .env
-
+.env.example
 ### NetBeans
 nbproject/private/
 build/
