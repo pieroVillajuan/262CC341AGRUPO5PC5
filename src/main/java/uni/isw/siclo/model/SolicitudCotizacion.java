@@ -61,7 +61,7 @@ public class SolicitudCotizacion {
             inverseJoinColumns = @JoinColumn(name = "id_proveedor"))
     private Set<Proveedor> proveedores = new LinkedHashSet<>();
 
-        public void agregarItem(ItemSolicitud item) {
+    public void agregarItem(ItemSolicitud item) {
         item.setSolicitud(this);
         items.add(item);
     }
